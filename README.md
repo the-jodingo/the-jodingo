@@ -1,6 +1,6 @@
 # Hi, I'm Joash Odingo
 
-**Associate DevOps Engineer | Cloud & Infrastructure Automation — Tulsa, OK**
+**Cloud and DevOps Engineer | Cloud & Infrastructure Automation — Tulsa, OK**
 
 DevOps engineer passionate about automation, scalability, and clean deployment practices. I build infrastructure as code, CI/CD pipelines, and observable platforms — mostly in AWS, Terraform, and Kubernetes.
 
@@ -46,7 +46,7 @@ DevOps engineer passionate about automation, scalability, and clean deployment p
 
 ## Currently
 
-- Open to Junior/Associate DevOps Engineer, Cloud Engineer, and Junior SRE roles — remote (US) or Tulsa, OK
+- Open to Remote and Hybrid DevOps Engineer, Cloud Engineer, Platform and SRE roles — (US) or Tulsa, OK
 
 ## Connect
 
