@@ -1,54 +1,61 @@
 # Hi, I'm Joash Odingo
 
-**Cloud and DevOps Engineer | Cloud & Infrastructure Automation — Tulsa, OK**
+**Associate DevOps & Cloud Engineer · AWS · Terraform · Kubernetes · CI/CD**
+Tulsa, OK · open to Dallas, hybrid, or remote (US)
 
-DevOps engineer passionate about automation, scalability, and clean deployment practices. I build infrastructure as code, CI/CD pipelines, and observable platforms — mostly in AWS, Terraform, and Kubernetes.
+I build cloud infrastructure from code and ship it through automated pipelines.
+Before DevOps, I spent six years in 24/7 manufacturing operations: first
+responder for equipment faults, root-cause analysis, SOPs and audits, and lead
+of a 12-person shift crew. I bring the same habits to on-call, incidents, and
+runbooks.
 
-## 🛠️ My Tech Stack
+## Tools I use in these projects
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Nexus](https://img.shields.io/badge/Nexus-000000?style=for-the-badge&logo=sonatype&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Tomcat](https://img.shields.io/badge/Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
-## What I do
+## Projects
 
-- **Cloud & IaC:** AWS (EC2, VPC, ALB, S3, IAM, RDS, CloudWatch, Lambda, ECS Fargate), Terraform, CloudFormation
-- **CI/CD:** GitHub Actions, Jenkins, SonarQube, Nexus, Maven
-- **Containers & Orchestration:** Docker, Kubernetes fundamentals
-- **Config & Automation:** Ansible, Python, Bash, SQL
-- **Observability & Security:** Prometheus, Grafana, OWASP
-- **OS:** Linux (Ubuntu, RHEL)
+Each repo has an architecture diagram, step-by-step instructions to build it,
+and steps to tear it down.
 
-## Selected work
+| Project | What it shows | Stack |
+|---|---|---|
+| [infra-platform-project](https://github.com/the-jodingo/infra-platform-project) | A Python service on Amazon EKS, delivered through GitOps, with metrics and alerts | Terraform, EKS, ECR, GitHub Actions (OIDC), Helm, Argo CD, Prometheus, Grafana |
+| [terraform-aws-ec2-tier](https://github.com/the-jodingo/terraform-aws-ec2-tier) | A three-tier web app on AWS, built from Terraform modules, with plan-on-PR checks | Terraform, VPC, ALB, Auto Scaling, RDS MySQL, GitHub Actions, tflint, Checkov |
+| [Jenkins_Project0](https://github.com/the-jodingo/Jenkins_Project0) | A Jenkins pipeline that tests, scans, packages, and deploys a Java web app | Jenkins, Maven, JUnit, SonarQube, Docker, Trivy, Ansible |
+| [terraform-aws-cost-guardrails](https://github.com/the-jodingo/terraform-aws-cost-guardrails) | Budget alerts and a daily idle-resource report for any AWS account | Terraform, AWS Budgets, SNS, KMS, Lambda (Python), Checkov |
+| [devops-k8s-ingress-hpa](https://github.com/the-jodingo/devops-k8s-ingress-hpa) | Kubernetes Ingress and Horizontal Pod Autoscaling on a local kind cluster | Kubernetes, kind, metrics-server, kubeconform |
 
-- **Infra Platform Project** — Reference DevOps platform: Python service on Terraform-provisioned AWS (VPC, three private subnets, EKS), Jenkins CI, blue-green deploys, Prometheus + Grafana, NIST CSF-aligned security policy.
-- **Terraform AWS 3-Tier Web App** — VPC, ALB, Auto Scaling Group, RDS MySQL, S3 log storage.
-- **Terraform AWS Cost Guardrails** — Monthly AWS budget with encrypted SNS alerts.
-- **Jenkins Java Demo** — Small Java app with a six-stage Jenkins pipeline.
-- **DevOps Lab Series** — Hands-on Ansible roles (Nginx, server hardening, Docker deploy), Docker (multi-stage builds, Compose full-stack, hardened images, GHCR CI, monitoring stack), and Kubernetes (Deployments, ConfigMaps/Secrets, RBAC/NetworkPolicy, Ingress/HPA, StatefulSet Postgres).
+## How the projects fit together
 
-## Currently
+```mermaid
+flowchart LR
+    dev["Code change<br/>(pull request)"] --> ci["CI checks<br/>tests · lint · Trivy · Checkov"]
+    ci --> iac["Terraform<br/>VPC · EKS · ALB · RDS"]
+    ci --> img["Container image<br/>ECR / Docker Hub"]
+    img --> deploy["Deploy<br/>Argo CD · Ansible · Jenkins"]
+    iac --> aws["AWS account"]
+    deploy --> aws
+    aws --> obs["Observe<br/>Prometheus · Grafana · Budgets"]
+    obs -. alerts and lessons .-> dev
+```
 
-- Open to Remote and Hybrid DevOps Engineer, Cloud Engineer, Platform and SRE roles — (US) or Tulsa, OK
+## Now
 
-## Connect
+- Looking for DevOps Engineer, Cloud Engineer, SRE, and Platform roles
+- Authorized to work in the U.S.
 
-- LinkedIn: [linkedin.com/in/the-jodingo](https://www.linkedin.com/in/the-jodingo)
-- U.S. Person (ITAR/EAR eligible) · Clearance eligible
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/the-jodingo)
