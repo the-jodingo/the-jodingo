@@ -40,18 +40,6 @@ and steps to tear it down.
 
 ![Animated architecture diagram: How My Projects Fit Together](docs/images/architecture.svg)
 
-```mermaid
-flowchart LR
-    dev["Code change<br/>(pull request)"] --> ci["CI checks<br/>tests · lint · Trivy · Checkov"]
-    ci --> iac["Terraform<br/>VPC · EKS · ALB · RDS"]
-    ci --> img["Container image<br/>ECR / Docker Hub"]
-    img --> deploy["Deploy<br/>Argo CD · Ansible · Jenkins"]
-    iac --> aws["AWS account"]
-    deploy --> aws
-    aws --> obs["Observe<br/>Prometheus · Grafana · Budgets"]
-    obs -. alerts and lessons .-> dev
-```
-
 ## Now
 
 - Looking for DevOps Engineer, Cloud Engineer, SRE, and Platform roles
