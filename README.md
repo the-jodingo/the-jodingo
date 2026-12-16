@@ -38,6 +38,8 @@ and steps to tear it down.
 
 ## How the projects fit together
 
+![Animated architecture diagram: How My Projects Fit Together](docs/images/architecture.svg)
+
 ```mermaid
 flowchart LR
     dev["Code change<br/>(pull request)"] --> ci["CI checks<br/>tests · lint · Trivy · Checkov"]
